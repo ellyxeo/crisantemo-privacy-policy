@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="description" content="Política de Privacidad de Crisantemo - TTS." />
+  <title>Política de Privacidad | Crisantemo</title>
+
+  <style>
+    :root {
+      --bg: #f6f8f7;
+      --surface: #ffffff;
+      --surface-soft: #eef7f3;
+      --text: #17201c;
+      --muted: #5f6d66;
+      --border: #d9e3de;
+      --accent: #2f7d5c;
+      --accent-strong: #1f6347;
+      --accent-soft: #dff2e9;
+      --warning: #fff5d8;
+      --warning-border: #e7cc73;
+      --shadow: 0 18px 50px rgba(26, 61, 46, 0.08);
+      --radius-lg: 28px;
+      --radius-md: 18px;
+      --radius-sm: 12px;
+      --max-width: 920px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101512;
+        --surface: #171d19;
+        --surface-soft: #1d2923;
+        --text: #edf5f0;
+        --muted: #acbcb3;
+        --border: #2b3831;
+        --accent: #7fd6aa;
+        --accent-strong: #a3e7c4;
+        --accent-soft: #20392d;
+        --warning: #302b1b;
+        --warning-border: #74632d;
+        --shadow: 0 18px 50px rgba(0, 0, 0, 0.25);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+        "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(80, 176, 132, 0.12), transparent 34rem),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    a {
+      color: var(--accent-strong);
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      text-decoration-thickness: 2px;
+    }
+
+    .page {
+      width: min(calc(100% - 32px), var(--max-width));
+      margin: 0 auto;
+      padding: 48px 0 72px;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: clamp(28px, 6vw, 54px);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      background: var(--surface);
+      box-shadow: var(--shadow);
+    }
+
+    .flower {
+      width: 62px;
+      height: 62px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 22px;
+      border-radius: 20px;
+      background: var(--accent-soft);
+      font-size: 34px;
+      user-select: none;
+    }
+
+    h1, h2, h3 {
+      line-height: 1.2;
+      letter-spacing: -0.025em;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.15rem, 7vw, 4.3rem);
+    }
+
+    .subtitle {
+      max-width: 680px;
+      margin: 16px 0 0;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 24px;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      min-height: 34px;
+      padding: 6px 12px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: var(--surface-soft);
+      color: var(--muted);
+      font-size: 0.88rem;
+      font-weight: 650;
+    }
+
+    .toc,
+    .section {
+      margin-top: 22px;
+      padding: clamp(22px, 4vw, 34px);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      background: var(--surface);
+    }
+
+    .toc h2,
+    .section h2 {
+      margin-top: 0;
+    }
+
+    .toc-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .toc a {
+      display: block;
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--surface-soft);
+      text-decoration: none;
+      font-weight: 650;
+    }
+
+    .toc a:hover {
+      border-color: var(--accent);
+    }
+
+    .callout {
+      margin: 20px 0;
+      padding: 18px 20px;
+      border: 1px solid var(--warning-border);
+      border-radius: var(--radius-sm);
+      background: var(--warning);
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin: 20px 0;
+    }
+
+    .info-card {
+      padding: 18px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--surface-soft);
+    }
+
+    .info-card strong {
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    ul {
+      padding-left: 1.3rem;
+    }
+
+    li + li {
+      margin-top: 8px;
+    }
+
+    code {
+      padding: 2px 6px;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      background: var(--surface-soft);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+    }
+
+    footer {
+      padding: 34px 16px 0;
+      color: var(--muted);
+      text-align: center;
+      font-size: 0.9rem;
+    }
+
+    .contact-link {
+      display: inline-flex;
+      margin-top: 10px;
+      padding: 11px 16px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 750;
+    }
+
+    @media (max-width: 680px) {
+      .page {
+        width: min(calc(100% - 20px), var(--max-width));
+        padding-top: 10px;
+      }
+
+      .hero {
+        border-radius: 22px;
+      }
+
+      .toc-grid,
+      .info-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="page">
+    <header class="hero">
+      <div class="flower" aria-hidden="true">🌼</div>
+      <h1>Política de Privacidad</h1>
+      <p class="subtitle">
+        Esta Política de Privacidad explica cómo <strong>Crisantemo - TTS</strong>
+        trata la información cuando utilizas la aplicación para convertir texto en voz,
+        reproducir, organizar y guardar audios.
+      </p>
+
+      <div class="meta">
+        <span class="chip">Aplicación: Crisantemo - TTS</span>
+        <span class="chip">Desarrollador: Ellyxeo Apps</span>
+        <span class="chip">
+          Última actualización:
+          <time datetime="2026-08-16">16 de agosto de 2026</time>
+        </span>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="Contenido de la política">
+      <h2>Contenido</h2>
+      <div class="toc-grid">
+        <a href="#resumen">1. Resumen</a>
+        <a href="#datos">2. Información tratada</a>
+        <a href="#tts">3. Conversión de texto a voz</a>
+        <a href="#local">4. Datos almacenados localmente</a>
+        <a href="#publicidad">5. Publicidad y AdMob</a>
+        <a href="#permisos">6. Permisos</a>
+        <a href="#terceros">7. Servicios de terceros</a>
+        <a href="#retencion">8. Conservación y eliminación</a>
+        <a href="#seguridad">9. Seguridad</a>
+        <a href="#menores">10. Menores de edad</a>
+        <a href="#derechos">11. Opciones del usuario</a>
+        <a href="#cambios">12. Cambios y contacto</a>
+      </div>
+    </nav>
+
+    <section class="section" id="resumen">
+      <h2>1. Resumen</h2>
+      <p>
+        Crisantemo no requiere la creación de una cuenta para utilizar sus funciones
+        principales. El desarrollador no solicita directamente datos como nombre,
+        dirección, número de teléfono o correo electrónico para usar la aplicación.
+      </p>
+      <p>
+        Sin embargo, ciertas funciones necesitan comunicarse con servicios externos.
+        En particular, el texto que solicitas convertir en voz se envía a un servicio
+        de síntesis de voz, y la aplicación utiliza Google AdMob para mostrar anuncios.
+        Estos terceros pueden tratar determinados datos de acuerdo con sus propias
+        políticas y finalidades.
+      </p>
+    </section>
+
+    <section class="section" id="datos">
+      <h2>2. Información que puede ser tratada</h2>
+
+      <div class="info-grid">
+        <div class="info-card">
+          <strong>Texto y ajustes de voz</strong>
+          El texto introducido para generar audio, la voz elegida y la información
+          necesaria para solicitar la síntesis de voz.
+        </div>
+
+        <div class="info-card">
+          <strong>Historial y preferencias</strong>
+          Textos, proyectos, historial de audios, voz seleccionada, velocidad,
+          tono, favoritos y otras preferencias guardadas localmente.
+        </div>
+
+        <div class="info-card">
+          <strong>Archivos de audio</strong>
+          Audios generados o exportados que se almacenan en el dispositivo cuando
+          el usuario decide guardarlos.
+        </div>
+
+        <div class="info-card">
+          <strong>Datos relacionados con publicidad</strong>
+          Determinados datos técnicos, identificadores e interacciones pueden ser
+          tratados automáticamente por Google Mobile Ads para publicidad, medición,
+          análisis y prevención de fraude.
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="tts">
+      <h2>3. Conversión de texto a voz</h2>
+      <p>
+        Para generar voz, Crisantemo transmite por Internet el texto proporcionado por
+        el usuario, junto con la voz o servicio seleccionado, al servicio externo
+        <strong>LazyPy TTS</strong>. LazyPy puede actuar como intermediario de distintos
+        proveedores de síntesis de voz.
+      </p>
+
+      <div class="callout">
+        <strong>Importante:</strong> no introduzcas contraseñas, datos bancarios,
+        documentos de identidad, información médica confidencial u otra información
+        sensible que no desees enviar a un servicio externo de texto a voz.
+      </div>
+
+      <p>
+        Crisantemo no controla la infraestructura, las políticas de conservación ni
+        las prácticas de los proveedores de TTS externos. El tratamiento realizado
+        por dichos servicios se rige por sus propios términos y políticas.
+      </p>
+    </section>
+
+    <section class="section" id="local">
+      <h2>4. Datos almacenados localmente</h2>
+      <p>
+        La aplicación guarda en el dispositivo información necesaria para ofrecer
+        funciones como historial, proyectos, favoritos, ajustes y reproducción de
+        audios. Estos datos se utilizan para el funcionamiento de la aplicación y no
+        se envían al desarrollador como una base de datos de usuarios.
+      </p>
+      <p>
+        Algunos datos locales podrían formar parte de las copias de seguridad del
+        sistema Android si el usuario tiene habilitadas dichas copias en su dispositivo.
+        Esa función depende de la configuración y servicios del sistema operativo.
+      </p>
+    </section>
+
+    <section class="section" id="publicidad">
+      <h2>5. Publicidad, Google AdMob y consentimiento</h2>
+      <p>
+        Crisantemo utiliza <strong>Google Mobile Ads (AdMob)</strong> para mostrar anuncios.
+        Google indica que su SDK puede recopilar y compartir automáticamente datos como:
+      </p>
+      <ul>
+        <li>dirección IP, que puede utilizarse para estimar una ubicación general;</li>
+        <li>interacciones con la aplicación y con los anuncios;</li>
+        <li>información de diagnóstico y rendimiento;</li>
+        <li>
+          identificadores del dispositivo o de la aplicación, incluido el identificador
+          publicitario de Android cuando corresponda.
+        </li>
+      </ul>
+      <p>
+        Estos datos pueden utilizarse para publicidad, análisis, medición y prevención
+        de fraude, de acuerdo con las políticas de Google.
+      </p>
+      <p>
+        La aplicación también integra la <strong>Google User Messaging Platform (UMP)</strong>
+        para gestionar mensajes y opciones de privacidad cuando sea necesario según la
+        región o la configuración aplicable. Cuando la opción esté disponible, puedes
+        revisar o modificar tus preferencias desde la sección de privacidad de la app.
+      </p>
+      <p>
+        Más información:
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
+          Política de Privacidad de Google
+        </a>
+        y
+        <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">
+          cómo utiliza Google los datos en publicidad
+        </a>.
+      </p>
+    </section>
+
+    <section class="section" id="permisos">
+      <h2>6. Permisos de la aplicación</h2>
+      <p>Crisantemo puede utilizar los siguientes permisos:</p>
+      <ul>
+        <li>
+          <strong>Acceso a Internet:</strong> necesario para solicitar la generación de
+          voz, descargar el audio generado y cargar contenido publicitario.
+        </li>
+        <li>
+          <strong>Almacenamiento en versiones antiguas de Android:</strong> puede utilizarse
+          para guardar archivos de audio en dispositivos con versiones antiguas del
+          sistema. En versiones modernas de Android se utilizan los mecanismos de
+          almacenamiento correspondientes del sistema.
+        </li>
+      </ul>
+      <p>
+        Crisantemo no necesita acceso al micrófono, ubicación precisa, contactos o cámara
+        para realizar su función principal de texto a voz.
+      </p>
+    </section>
+
+    <section class="section" id="terceros">
+      <h2>7. Servicios de terceros</h2>
+      <p>La aplicación puede comunicarse con los siguientes servicios externos:</p>
+      <ul>
+        <li>
+          <strong>LazyPy TTS:</strong> procesamiento de solicitudes de texto a voz y acceso
+          a proveedores de síntesis de voz.
+          <a href="https://lazypy.ro/tts/" target="_blank" rel="noopener noreferrer">Sitio web</a>.
+        </li>
+        <li>
+          <strong>Google AdMob / Google Mobile Ads:</strong> presentación, medición y gestión
+          de publicidad.
+        </li>
+        <li>
+          <strong>Google User Messaging Platform:</strong> gestión de mensajes y elecciones
+          de privacidad relacionadas con publicidad.
+        </li>
+      </ul>
+      <p>
+        Los servicios de terceros tienen sus propias prácticas de privacidad. Esta
+        política describe el comportamiento de Crisantemo, pero no sustituye las
+        políticas de esos proveedores.
+      </p>
+    </section>
+
+    <section class="section" id="retencion">
+      <h2>8. Conservación y eliminación de datos</h2>
+      <p>
+        El historial, los proyectos, preferencias y otros datos locales permanecen en el
+        dispositivo mientras el usuario los conserve. Pueden eliminarse mediante las
+        funciones disponibles en la aplicación, borrando los datos de Crisantemo desde
+        los ajustes de Android o desinstalando la aplicación.
+      </p>
+      <p>
+        Los audios exportados fuera del almacenamiento interno de la app pueden permanecer
+        en el dispositivo incluso después de desinstalarla, hasta que el usuario los elimine.
+      </p>
+      <p>
+        La conservación de información tratada por Google, LazyPy u otros proveedores de
+        TTS depende de las políticas y configuraciones de esos terceros.
+      </p>
+    </section>
+
+    <section class="section" id="seguridad">
+      <h2>9. Seguridad</h2>
+      <p>
+        Se utilizan conexiones HTTPS para las comunicaciones de red implementadas por la
+        aplicación. No obstante, ningún sistema de transmisión o almacenamiento digital
+        puede garantizar una seguridad absoluta. Se recomienda evitar introducir contenido
+        especialmente sensible en las funciones de síntesis de voz.
+      </p>
+    </section>
+
+    <section class="section" id="menores">
+      <h2>10. Privacidad de menores de edad</h2>
+      <p>
+        Crisantemo no solicita deliberadamente datos personales como requisito para crear
+        una cuenta, ya que la aplicación no requiere registro. Los usuarios menores de edad
+        deben utilizar servicios en línea y funciones con publicidad conforme a las reglas
+        aplicables y, cuando corresponda, con la supervisión o autorización de su padre,
+        madre o tutor.
+      </p>
+      <p>
+        Si consideras que se ha proporcionado información personal de un menor de forma
+        inapropiada, puedes contactar al desarrollador mediante el correo indicado al final
+        de esta política.
+      </p>
+    </section>
+
+    <section class="section" id="derechos">
+      <h2>11. Opciones y control del usuario</h2>
+      <p>Dependiendo de tu dispositivo, región y configuración, puedes:</p>
+      <ul>
+        <li>eliminar el historial y contenido local de Crisantemo;</li>
+        <li>borrar los datos de la aplicación desde los ajustes de Android;</li>
+        <li>eliminar manualmente los audios exportados;</li>
+        <li>restablecer o eliminar el identificador publicitario desde Android;</li>
+        <li>
+          gestionar las opciones de privacidad de anuncios desde Crisantemo cuando Google
+          UMP determine que esa opción debe mostrarse;
+        </li>
+        <li>desinstalar la aplicación para detener su uso.</li>
+      </ul>
+    </section>
+
+    <section class="section" id="cambios">
+      <h2>12. Cambios a esta política y contacto</h2>
+      <p>
+        Esta Política de Privacidad puede actualizarse cuando cambien las funciones de la
+        aplicación, los servicios de terceros o los requisitos aplicables. La fecha de la
+        versión vigente aparecerá al inicio de esta página.
+      </p>
+
+      <h3>Contacto</h3>
+      <p>
+        Para consultas relacionadas con privacidad, tratamiento de datos o esta política,
+        puedes contactar a:
+      </p>
+
+      <!-- IMPORTANTE: reemplaza este correo antes de publicar la página. -->
+      <p>
+        <strong>Ellyxeo Apps</strong><br />
+        Correo: <a href="mailto:ellyxeo@gmail.com">ellyxeo@gmail.com</a>
+      </p>
+
+      <a class="contact-link" href="mailto:ellyxeo@gmail.com">
+        Contactar al desarrollador
+      </a>
+    </section>
+
+    <footer>
+      © 2026 Ellyxeo Apps · Crisantemo - TTS<br />
+      Esta página está diseñada para alojarse como un sitio estático en GitHub Pages.
+    </footer>
+  </main>
+</body>
+</html>
